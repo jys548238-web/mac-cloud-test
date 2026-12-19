@@ -1,0 +1,5 @@
+{
+  "platform": "macos",
+  "baseInstall": "brew install cocoapods fastlane swiftlint xcodegen || true",
+  "install": "echo mac-env-ready && sw_vers && xcodebuild -version && uname -m"
+}
